@@ -13,7 +13,7 @@
 
 
 ## Git連携
-GitForWindows(https://git-for-windows.github.io/)をインストールしている場合、
+[Git for Windows](https://git-for-windows.github.io/) をインストールしている場合、
 Git連携機能を使用できます。
 Git連携を使用することによってエディタからコミットを行うことができます。
 
